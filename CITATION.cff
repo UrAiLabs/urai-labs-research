@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you refer to this dated archive, please cite it as below. Individual results must be cited with their stated scope and sources."
+title: "URAI Labs Research: Public research archive, 2024–2026"
+type: dataset
+authors:
+  - name: "URAI Labs Research"
+date-released: 2026-12-22
+version: "2026-12-22"
+url: "https://urai-labs-research-adam-cohagen-clamp.urai-labs-4968.chatgpt.site/"
+abstract: "A selected public record of 28 research-result summaries. Adam Cohagen Clamp is the founder and system architect. The archive distinguishes bounded verification from general proof, internal review from independent peer review, and proposed work from completed results."
