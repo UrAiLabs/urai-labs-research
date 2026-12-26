@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "organization": "UrAiLabs",
+  "canonicalReleaseRepository": "UrAiLabs/urai-genesis-release",
+  "canonicalProductionBranch": "main",
+  "currentReviewBranch": "codex/authority-map-20261226",
+  "canonicalPublicDomain": "https://urai.app",
+  "localRepository": "UrAiLabs/urai-labs-research",
+  "localBranch": "main",
+  "productionDeployment": "approval-required",
+  "stagingDeployment": "isolated-and-non-production",
+  "archivedRepositories": "read-only",
+  "historicalReferencePolicy": "LifeLoggerAI references must be explicitly labeled historical"
+}
