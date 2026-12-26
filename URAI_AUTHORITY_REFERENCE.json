@@ -10,5 +10,10 @@
   "productionDeployment": "approval-required",
   "stagingDeployment": "isolated-and-non-production",
   "archivedRepositories": "read-only",
-  "historicalReferencePolicy": "LifeLoggerAI references must be explicitly labeled historical"
+  "historicalReferencePolicy": "LifeLoggerAI references must be explicitly labeled historical",
+  "firebase": {
+    "projectId": null,
+    "hostingSite": null,
+    "status": "static research archive; no Firebase target"
+  }
 }
